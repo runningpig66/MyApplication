@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="base_url">BASE_URL:%1$s</string>
+</resources>
